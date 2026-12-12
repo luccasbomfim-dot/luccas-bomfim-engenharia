@@ -2,8 +2,8 @@
 
 Site oficial e portfólio técnico publicado em: **[luccasbomfim-engenharia.netlify.app](https://luccasbomfim-engenharia.netlify.app/)**
 
-**Responsável Técnico:** Eng. Civil Luccas Bomfim • **CREA-RJ 2020260353878**  
-**Formação:** Afya — Universidade Unigranrio (Duque de Caxias)  
+**Responsável Técnico:** Eng. Civil Luccas Bomfim • **CREA-RJ 2020260353878**
+**Formação:** Afya — Universidade Unigranrio (Duque de Caxias)
 **Atendimento:** Duque de Caxias / RJ e Remoto para todo o Brasil • Emissão de **ART** e **Nota Fiscal**
 
 ---
@@ -60,11 +60,10 @@ Site oficial e portfólio técnico publicado em: **[luccasbomfim-engenharia.netl
 
 ## Tecnologias do Portfólio Web
 - HTML5 semântico + CSS3 responsivo (tema claro/escuro estilo blueprint técnico)
-- JavaScript puro (filtros por categoria, modal <dialog> com prévia ampliada, formulário integrado ao WhatsApp e gerador offline de QR Code Pix BACEN/EMVCo)
+- JavaScript puro (filtros por categoria, modal <dialog> com prévia ampliada, formulário de contato e portfólio interativo)
 
 ## Contatos
 - 🌐 **Site:** https://luccasbomfim-engenharia.netlify.app/
-- 💬 **WhatsApp:** [(21) 97628-2604](https://wa.me/5521976282604)
 - 📧 **E-mail:** luccas_bomfim@hotmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/luccasobomfim](https://www.linkedin.com/in/luccasobomfim)
 - 📸 **Instagram:** [@lbomfim_1999](https://www.instagram.com/lbomfim_1999/)
